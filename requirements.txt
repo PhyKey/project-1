@@ -1,0 +1,7 @@
+requests
+pandas
+pyarrow
+psycopg[binary]
+pytest
+python-dotenv
+

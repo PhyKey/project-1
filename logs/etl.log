@@ -1,0 +1,168 @@
+2025-12-01 20:37:26 | INFO | __main__ | Starting ETL process
+2025-12-01 20:37:26 | INFO | fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-01 20:37:28 | INFO | fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251201_203728.json(records=100)
+2025-12-01 20:37:28 | INFO | transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251201_203728.json
+2025-12-01 20:37:28 | INFO | transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251201_203728.parquet (records=100)
+2025-12-01 20:37:28 | INFO | load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251201_203728.parquet
+2025-12-01 20:37:28 | INFO | load.load_data | Connecting to database
+2025-12-01 20:37:40 | INFO | load.load_data | Successfully loaded 100 records into the database
+2025-12-01 20:37:40 | INFO | __main__ | ETL run completed successfully
+2025-12-01 20:51:08 | INFO | __main__ | Starting ETL process
+2025-12-01 20:51:08 | INFO | fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-01 20:51:10 | INFO | fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251201_205110.json(records=100)
+2025-12-01 20:51:10 | INFO | transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251201_205110.json
+2025-12-01 20:51:10 | INFO | transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251201_205110.parquet (records=100)
+2025-12-01 20:51:10 | INFO | load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251201_205110.parquet
+2025-12-01 20:51:10 | INFO | load.load_data | Connecting to database
+2025-12-01 20:51:23 | INFO | load.load_data | Successfully loaded 100 records into the database
+2025-12-01 20:51:23 | INFO | __main__ | ETL run completed successfully
+2025-12-01 21:01:27 | INFO | __main__ | Loading processed data from dummy_file
+2025-12-02 17:55:19 | INFO | __main__ | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 17:55:21 | INFO | __main__ | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_175521.json(records=100)
+2025-12-02 17:59:56 | INFO | __main__ | Starting ETL process
+2025-12-02 17:59:56 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 17:59:58 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_175957.json(records=100)
+2025-12-02 17:59:58 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_175957.json
+2025-12-02 17:59:58 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_175958.parquet (records=100)
+2025-12-02 17:59:58 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_175958.parquet
+2025-12-02 17:59:59 | INFO | src.load.load_data | Connecting to database
+2025-12-02 18:00:12 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 18:00:12 | INFO | __main__ | ETL run completed successfully
+2025-12-02 18:06:09 | INFO | __main__ | Starting ETL process
+2025-12-02 18:06:09 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 18:06:11 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_180611.json(records=100)
+2025-12-02 18:06:11 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_180611.json
+2025-12-02 18:06:11 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_180611.parquet (records=100)
+2025-12-02 18:06:11 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_180611.parquet
+2025-12-02 18:06:11 | INFO | src.load.load_data | Connecting to database
+2025-12-02 18:06:23 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 18:06:23 | INFO | __main__ | ETL run completed successfully
+2025-12-02 18:20:34 | INFO | __main__ | Starting ETL process
+2025-12-02 18:20:34 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 18:20:36 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_182036.json(records=100)
+2025-12-02 18:20:36 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_182036.json
+2025-12-02 18:20:36 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_182036.parquet (records=100)
+2025-12-02 18:20:36 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_182036.parquet
+2025-12-02 18:20:37 | INFO | src.load.load_data | Connecting to database
+2025-12-02 18:20:49 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 18:20:49 | INFO | __main__ | ETL run completed successfully
+2025-12-02 18:22:03 | INFO | __main__ | Starting ETL process
+2025-12-02 18:22:03 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 18:22:04 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_182204.json(records=100)
+2025-12-02 18:22:04 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_182204.json
+2025-12-02 18:22:04 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_182204.parquet (records=100)
+2025-12-02 18:22:04 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_182204.parquet
+2025-12-02 18:22:04 | INFO | src.load.load_data | Connecting to database
+2025-12-02 18:22:16 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 18:22:16 | INFO | __main__ | ETL run completed successfully
+2025-12-02 19:04:40 | INFO | __main__ | Starting ETL process
+2025-12-02 19:04:40 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:04:41 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_190441.json(records=100)
+2025-12-02 19:04:41 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_190441.json
+2025-12-02 19:04:41 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_190441.parquet (records=100)
+2025-12-02 19:04:41 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_190441.parquet
+2025-12-02 19:04:42 | INFO | src.load.load_data | Connecting to database
+2025-12-02 19:04:53 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 19:04:53 | INFO | __main__ | ETL run completed successfully
+2025-12-02 19:21:08 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:21:10 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_192110.json(records=100)
+2025-12-02 19:21:10 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-0\test_transform_output0\raw.json
+2025-12-02 19:21:10 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_192110.parquet (records=1)
+2025-12-02 19:23:09 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:23:10 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_192310.json(records=100)
+2025-12-02 19:23:10 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-1\test_transform_output0\raw.json
+2025-12-02 19:23:10 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_192310.parquet (records=1)
+2025-12-02 19:23:53 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:23:55 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_192355.json(records=100)
+2025-12-02 19:23:55 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-2\test_transform_output0\raw.json
+2025-12-02 19:23:55 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_192355.parquet (records=1)
+2025-12-02 19:28:43 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:28:45 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_192845.json(records=100)
+2025-12-02 19:28:45 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-3\test_transform_output0\raw.json
+2025-12-02 19:28:45 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_192845.parquet (records=1)
+2025-12-02 19:30:42 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:30:43 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193043.json(records=100)
+2025-12-02 19:30:43 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-4\test_transform_output0\raw.json
+2025-12-02 19:30:43 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193043.parquet (records=1)
+2025-12-02 19:31:19 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:31:20 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193120.json(records=100)
+2025-12-02 19:31:20 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-5\test_transform_output0\raw.json
+2025-12-02 19:31:20 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193120.parquet (records=1)
+2025-12-02 19:33:39 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:33:40 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193340.json(records=100)
+2025-12-02 19:33:41 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-6\test_transform_output0\raw.json
+2025-12-02 19:33:41 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193341.parquet (records=1)
+2025-12-02 19:36:19 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:36:20 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193620.json(records=100)
+2025-12-02 19:36:20 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-7\test_transform_output0\raw.json
+2025-12-02 19:36:20 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193620.parquet (records=1)
+2025-12-02 19:36:39 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:36:40 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193640.json(records=100)
+2025-12-02 19:36:40 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-8\test_transform_output0\raw.json
+2025-12-02 19:36:40 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193640.parquet (records=1)
+2025-12-02 19:38:36 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:38:37 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_193837.json(records=100)
+2025-12-02 19:38:37 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-9\test_transform_output0\raw.json
+2025-12-02 19:38:37 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_193837.parquet (records=1)
+2025-12-02 19:44:57 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:44:58 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_194458.json(records=100)
+2025-12-02 19:44:58 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-10\test_transform_output0\raw.json
+2025-12-02 19:44:58 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_194458.parquet (records=1)
+2025-12-02 19:50:41 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:50:43 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_195043.json(records=100)
+2025-12-02 19:50:43 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-11\test_transform_output0\raw.json
+2025-12-02 19:50:44 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_195043.parquet (records=1)
+2025-12-02 19:53:05 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:53:06 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_195306.json(records=100)
+2025-12-02 19:53:06 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-12\test_transform_output0\raw.json
+2025-12-02 19:53:06 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_195306.parquet (records=1)
+2025-12-02 19:57:59 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 19:58:01 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_195801.json(records=100)
+2025-12-02 19:58:01 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-13\test_transform_output0\raw.json
+2025-12-02 19:58:01 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_195801.parquet (records=1)
+2025-12-02 20:02:29 | INFO | __main__ | Starting ETL process
+2025-12-02 20:02:29 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 20:02:31 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_200231.json(records=100)
+2025-12-02 20:02:31 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\posts_20251202_200231.json
+2025-12-02 20:02:31 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_200231.parquet (records=100)
+2025-12-02 20:02:31 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_200231.parquet
+2025-12-02 20:02:31 | INFO | src.load.load_data | Connecting to database
+2025-12-02 20:04:43 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 20:04:44 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_200444.json(records=100)
+2025-12-02 20:04:44 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-14\test_transform_output0\raw.json
+2025-12-02 20:04:44 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_200444.parquet (records=1)
+2025-12-02 20:08:03 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 20:08:04 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_200804.json(records=100)
+2025-12-02 20:08:04 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-15\test_transform_output0\raw.json
+2025-12-02 20:08:05 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_200804.parquet (records=1)
+2025-12-02 20:08:42 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 20:08:43 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\posts_20251202_200843.json(records=100)
+2025-12-02 20:08:43 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\AppData\Local\Temp\pytest-of-putri\pytest-16\test_transform_output0\raw.json
+2025-12-02 20:08:43 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\posts_cleaned_20251202_200843.parquet (records=1)
+2025-12-02 11:57:33 | INFO | __main__ | Starting ETL process
+2025-12-02 11:57:33 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 11:57:33 | INFO | src.fetch.fetch_data | Saved raw data to /app/data/raw/posts_20251202_115733.json(records=100)
+2025-12-02 11:57:33 | INFO | src.transform.transform_data | Loading raw data from /app/data/raw/posts_20251202_115733.json
+2025-12-02 11:57:34 | INFO | src.transform.transform_data | Saved processed data to /app/data/processed/posts_cleaned_20251202_115733.parquet (records=100)
+2025-12-02 11:57:34 | INFO | src.load.load_data | Loading processed data from /app/data/processed/posts_cleaned_20251202_115733.parquet
+2025-12-02 11:57:34 | INFO | src.load.load_data | Connecting to database
+2025-12-02 12:00:04 | INFO | __main__ | Starting ETL process
+2025-12-02 12:00:04 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 12:00:04 | INFO | src.fetch.fetch_data | Saved raw data to /app/data/raw/posts_20251202_120004.json(records=100)
+2025-12-02 12:00:04 | INFO | src.transform.transform_data | Loading raw data from /app/data/raw/posts_20251202_120004.json
+2025-12-02 12:00:05 | INFO | src.transform.transform_data | Saved processed data to /app/data/processed/posts_cleaned_20251202_120004.parquet (records=100)
+2025-12-02 12:00:05 | INFO | src.load.load_data | Loading processed data from /app/data/processed/posts_cleaned_20251202_120004.parquet
+2025-12-02 12:00:05 | INFO | src.load.load_data | Connecting to database
+2025-12-02 12:00:16 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 12:00:16 | INFO | __main__ | ETL run completed successfully
+2025-12-02 21:03:22 | INFO | __main__ | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 21:03:24 | INFO | __main__ | Saved raw data to C:\Users\putri\project-1\data\raw\data_20251202_210324.json(records=100)
+2025-12-02 21:06:15 | INFO | __main__ | Starting ETL process
+2025-12-02 21:06:15 | INFO | src.fetch.fetch_data | Starting data fetch from https://jsonplaceholder.typicode.com/posts
+2025-12-02 21:06:16 | INFO | src.fetch.fetch_data | Saved raw data to C:\Users\putri\project-1\data\raw\data_20251202_210616.json(records=100)
+2025-12-02 21:06:16 | INFO | src.transform.transform_data | Loading raw data from C:\Users\putri\project-1\data\raw\data_20251202_210616.json
+2025-12-02 21:06:16 | INFO | src.transform.transform_data | Saved processed data to C:\Users\putri\project-1\data\processed\data_cleaned_20251202_210616.parquet (records=100)
+2025-12-02 21:06:16 | INFO | src.load.load_data | Loading processed data from C:\Users\putri\project-1\data\processed\data_cleaned_20251202_210616.parquet
+2025-12-02 21:06:16 | INFO | src.load.load_data | Connecting to database
+2025-12-02 21:06:27 | INFO | src.load.load_data | Successfully loaded 100 records into the database
+2025-12-02 21:06:27 | INFO | __main__ | ETL run completed successfully
